@@ -379,7 +379,47 @@ insert recordt at 10 seconds
 random no
 sattus:pending:
 
-
 5 min cron:
 pending:
 complate
+
+
+
+Redis:
+broker db:
+
+Dhiraj Sir --> Dsa bacth -->ok thai jase
+----> staff  --> madam -->call -->time -->facultty -->batch
+
+User --> email ..... -->request -->db -->
+ worker -->mail task...
+
+---->
+employee management : 
+hr 200 employee:
+1 api call -> 10 rs 
+
+cache memory:
+
+website --->anylisis:
+
+queue:
+
+io-redis
+bullmq
+
+npm i ioredis
+npm i bullmq
+
+redis only install in linux
+
+
+
+
+
+
+
+
+
+
+
