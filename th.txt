@@ -415,6 +415,15 @@ redis only install in linux
 
 
 
+middleware:
+GETBY ID REQUEST:
+
+it will check data in redis by id:
+if data is not present then it will send request to controller
+if present then directy send response to user
+
+
+
 
 
 
